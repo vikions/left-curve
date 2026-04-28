@@ -20,7 +20,7 @@ This is a [monorepo](https://en.wikipedia.org/wiki/Monorepo) containing a number
 
 Prerequisites:
 
-- [Rust](https://rustup.rs/) 1.80+
+- [Rust](https://rustup.rs/) 1.89+
 - [Node.js](https://nodejs.org/en/download/) 23.0+
 - [pnpm](https://pnpm.io/)
 - [Just](https://just.systems/man/en/)
@@ -45,10 +45,16 @@ We use [VS Code](https://code.visualstudio.com/) as text editor with the followi
 
 ### Rust
 
-Install the `grug` command line software:
+Compile and install the Dango node software:
 
 ```shell
-just install
+just install-node
+```
+
+Compile and install the Dango client CLI:
+
+```shell
+just install-client
 ```
 
 Run tests:
